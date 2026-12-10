@@ -50,29 +50,35 @@ Email: shuang.zhou AT connect.polyu.hk
   **Shuang Zhou**<sup>#</sup>, Zidu Xu<sup>#</sup>, Mian Zhang<sup>#</sup>, Chunpu Xu<sup>#</sup>, Yawen Guo, Zaifu Zhan, Yi Fang, Sirui Ding, Jiashuo Wang, Kaishuai Xu, Liqiao Xia, Jeremy Yeung, Daochen Zha, Dongming Cai, Genevieve B. Melton, Mingquan Lin, Rui Zhang  
   *npj Artificial Intelligence*, 2025   
 
-- Cognitive Evaluation of Multimodal Large Language Models in Dental Radiography         
+- Cognitive Evaluation of Multimodal Large Language Models in Dental Radiography  
   Rongyang Wang, <strong>Shuang Zhou</strong><sup>†</sup>, Jiashuo Wang, Wenya Xie, Xiaoxia Che<sup>†</sup>  
-  *Journal of Dentistry*, 2026 (A leading journal in Dentistry)
+  *Journal of Dentistry*, 2026  
+  (Impact Factor: 4.8, JCR Q1, a leading journal in dentistry)      
 
 - Open-World Electrocardiogram Classification via Domain Knowledge-Driven Contrastive Learning  
   **Shuang Zhou**, Xiao Huang, Ninghao Liu, Wen Zhang, Yuan-Ting Zhang, Fu-Lai Chung  
   *Neural Networks*, 2024  
+  (Impact Factor: 6.3, JCR Q1)     
 
 - Denoising-Aware Contrastive Learning for Noisy Time Series  
   **Shuang Zhou**, Daochen Zha, Xiao Shen, Xiao Huang, Rui Zhang, Fu-Lai Chung  
   *International Joint Conference on Artificial Intelligence (IJCAI)*, 2024  
-  (Acceptance rate: 791/5651 = 14.0%, main track)  
+  (Acceptance rate: 791/5651 = 14.0%, main track)      
 
+- Improving Generalizability of Graph Anomaly Detection Models via Data Augmentation  
+  **Shuang Zhou**, Xiao Huang, Ninghao Liu, Huachi Zhou, Fu-Lai Chung, Long-Kai Huang  
+  *IEEE Transactions on Knowledge and Data Engineering (TKDE)*, 2023  
+  (Impact Factor: 11.6, JCR Q1)        
 
 
 
 
 # Awards
 
-- **2026 – MGB Research Clinical Research Fellowship Award**, Mass General Brigham, USA.
-- **2026 – Departmental Award**, MGB Clinical Research Day 2026, Mass General Brigham, USA.
-- **2019 – Entrance Scholarship**, Department of Computer Science and Engineering, The Chinese University of Hong Kong, China.
-- **2018 – Outstanding Graduate Student Award**, Wuhan University, China.
+- 2026 – MGB Research Clinical Research Fellowship Award, Mass General Brigham, USA.
+- 2026 – Departmental Award, MGB Clinical Research Day 2026, Mass General Brigham, USA.
+- 2019 – Entrance Scholarship, Department of Computer Science and Engineering, The Chinese University of Hong Kong, China.
+- 2018 – Outstanding Graduate Student Award, Wuhan University, China.
 
 
 
