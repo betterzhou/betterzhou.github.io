@@ -65,9 +65,17 @@ Email: shuang.zhou AT connect.polyu.hk
 
 
 
+
+
+# Awards
+
+- **2026 – MGB Research Clinical Research Fellowship Award**, Mass General Brigham, USA.
+- **2026 – Departmental Award**, MGB Clinical Research Day 2026, Mass General Brigham, USA.
+- **2019 – Entrance Scholarship**, Department of Computer Science and Engineering, The Chinese University of Hong Kong, China.
+- **2018 – Outstanding Graduate Student Award**, Wuhan University, China.
+
+
+
 # Talks
 
 - [10/2024] Invited by Prof. Ninghao Liu to give a guest lecture "An overview of open-set recognition" for CSCI 8265: Trustworthy Machine Learning at the University of Georgia.
-
-
-
