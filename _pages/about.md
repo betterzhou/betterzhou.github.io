@@ -53,7 +53,7 @@ Email: shuang.zhou AT connect.polyu.hk
 - Cognitive Evaluation of Multimodal Large Language Models in Dental Radiography  
   Rongyang Wang, <strong>Shuang Zhou</strong><sup>†</sup>, Jiashuo Wang, Wenya Xie, Xiaoxia Che<sup>†</sup>  
   *Journal of Dentistry*, 2026  
-  (Impact Factor: 4.8, JCR Q1, a leading journal in dentistry)      
+  (JCR Q1, a leading journal in dentistry)      
 
 - Open-World Electrocardiogram Classification via Domain Knowledge-Driven Contrastive Learning  
   **Shuang Zhou**, Xiao Huang, Ninghao Liu, Wen Zhang, Yuan-Ting Zhang, Fu-Lai Chung  
