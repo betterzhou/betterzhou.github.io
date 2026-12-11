@@ -21,7 +21,7 @@ Email: shuang.zhou AT connect.polyu.hk
 # News
 
 
-- 12/2026: One paper accepted for publication in *npj Artificial Intelligence*.
+- 12/2026 One paper accepted for publication in *npj Artificial Intelligence*.
 
 
 
