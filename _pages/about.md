@@ -17,6 +17,14 @@ I am looking for remote collaborators, especially clinicians or medical students
 Email: shuang.zhou AT connect.polyu.hk
 
 
+
+# News
+
+
+- 12/2026: One paper accepted for publication in *npj Artificial Intelligence*.
+
+
+
 # Preprint 
 (# indicates equal contributions, † denotes corresponding author)
 
