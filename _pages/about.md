@@ -82,7 +82,7 @@ Email: shuang.zhou AT connect.polyu.hk
 
 # Awards
 
-- 2026 – MGB Research Clinical Research Fellowship Award, Mass General Brigham, USA.
+- 2026 – MGB Research Clinical Research Fellowship Award (~USD 110K), Mass General Brigham, USA.
 - 2026 – Departmental Award, MGB Clinical Research Day 2026, Mass General Brigham, USA.
 - 2019 – Entrance Scholarship, Department of Computer Science and Engineering, The Chinese University of Hong Kong, China.
 - 2018 – Outstanding Graduate Student Award, Wuhan University, China.
